@@ -1,0 +1,32 @@
+name: Gerador de Link Proxy
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch: # Permite rodar manualmente clicando no botão "Run workflow"
+
+jobs:
+  generate-link:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do Repositório
+        uses: actions/checkout@v4
+
+      - name: Gerar Link Raw
+        run: |
+          # Pega o nome do usuário e do repositório automaticamente
+          USER=${GITHUB_REPOSITORY%/*}
+          REPO=${GITHUB_REPOSITORY#*/}
+          FILE="config.json"
+          
+          # Monta a URL do Raw do GitHub
+          RAW_URL="https://raw.githubusercontent.com/$USER/$REPO/main/$FILE"
+          
+          echo "----------------------------------------------------------------------"
+          echo "🚀 LINK DO PROXY GERADO COM SUCESSO!"
+          echo "----------------------------------------------------------------------"
+          echo "Clique no link abaixo para acessar a configuração Raw:"
+          echo "$RAW_URL"
+          echo "----------------------------------------------------------------------"
+          echo "Copie este link e cole no seu aplicativo de Proxy."
+          echo "----------------------------------------------------------------------"

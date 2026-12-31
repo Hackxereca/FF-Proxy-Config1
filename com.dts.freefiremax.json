@@ -1,0 +1,33 @@
+{
+  "game_settings": {
+    "version": "OB56",
+    "region": "US",
+    "precision_mode": "MAXIMUM",
+    "touch_response": "ULTRA_FAST"
+  },
+  "sensitivity_overrides": {
+    "Sensitivity": 100.0,
+    "Sensitivity_preset_0": 100.0,
+    "AuxAimSensitivity": 100.0,
+    "AuxAimSensitivity_preset_0": 100.0,
+    "ScopeSensitivity_1": 100.0,
+    "ScopeSensitivity_2": 100.0,
+    "ScopeSensitivity_4": 100.0,
+    "ScopeSensitivity_8": 100.0
+  },
+  "gameplay_tweaks": {
+    "AimAssist": 120,
+    "UseAuxAimNew": 120,
+    "UseAuxAimDash": 120,
+    "UseAuxAimDrive": 120,
+    "UseAuxAimParachute": 120,
+    "HighFPS": 120,
+    "SmoothHighFrame": 120,
+    "Quality": 120
+  },
+  "touch_optimization": {
+    "touch_precision": 100.0,
+    "input_lag_reduction": true,
+    "deadzone_removal": true
+  }
+}

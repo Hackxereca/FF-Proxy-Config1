@@ -16,7 +16,10 @@
     "ScopeSensitivity_8": 100.0
   },
   "gameplay_tweaks": {
-    "AimAssist": 120,
+    "aim_assist": {
+               "targets": ["bone_head", "bone_head", "bone_head_teste"],
+               "direction": "bone_head"
+             },
     "UseAuxAimNew": 120,
     "UseAuxAimDash": 120,
     "UseAuxAimDrive": 120,

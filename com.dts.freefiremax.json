@@ -12,7 +12,7 @@
     },
     "Movement": {
       "Tracking": true,
-      "Smoothness": 0.85,
+      "Smoothness": 0.01,
       "Interpolation": true,
       "UpdateMode": "LateUpdate"
     },

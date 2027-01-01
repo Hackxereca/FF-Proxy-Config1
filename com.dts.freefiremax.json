@@ -1,30 +1,26 @@
-// Exemplo de script para ProxyPin (Manipulação de Tráfego HTTP)
-// Este script altera cabeçalhos de requisição para simular fontes específicas
-function onRequest(request) {
-    // Alvo: com.dts.freefiremax
-    // Domínio de atualização/recursos: https://dl.aw.freefiremobile.com/live/abhotupdates/ios_max/optional/optionalavatarres/781/fileinfo
-    
-    if (request.url.includes("dl.aw.freefiremobile.com")) {
-        // Injeção de configurações via Headers para simular escrita no plist: /var/mobile/Library/Preferences/com.dts.freefiremax.plist
-        request.headers["X-FF-Resolution"] = "2880x1620";
-        request.headers["X-FF-RefreshRate"] = "120Hz";
-        request.headers["X-FF-FPS"] = "120";
-        request.headers["X-FF-TouchDelay"] = "0";
-        request.headers["X-FF-TouchResponse"] = "super_fast";
-        request.headers["X-FF-Recoil-Reduction"] = "100%";
-        request.headers["X-Injection-Path"] = "/var/mobile/Library/Preferences/com.dts.freefiremax.plist";
-        request.headers["X-FF-BoneHead-Size"] = "8.0";
-        request.headers["X-FF-BoneHead-PosX"] = "0";
-        request.headers["X-FF-BoneHead-PosY"] = "0";
+{
+  "rule_name": "Free Fire Max Injection",
+  "target_app": "com.dts.freefiremax",
+  "condition": {
+    "url_contains": "dl.aw.freefiremobile.com",
+    "target_url": "https://dl.aw.freefiremobile.com/live/abhotupdates/ios_max/optional/optionalavatarres/781/fileinfo"
+  },
+  "injection_settings": {
+    "path": "/var/mobile/Library/Preferences/com.dts.freefiremax.plist",
+    "headers": {
+      "X-FF-Resolution": "2880x1620",
+      "X-FF-RefreshRate": "120Hz",
+      "X-FF-FPS": "120",
+      "X-FF-TouchDelay": "0",
+      "X-FF-TouchResponse": "super_fast",
+      "X-FF-Recoil-Reduction": "100%",
+      "X-FF-BoneHead-Size": "8.0",
+      "X-FF-BoneHead-PosX": "0",
+      "X-FF-BoneHead-PosY": "0"
     }
-
-    request.headers["User-Agent"] = "Official-Game-Client/1.0";
-    request.headers["X-Source-Origin"] = "official";
-    
-    return request;
-}
-
-function onResponse(response) {
-    // Processa a resposta do servidor se necessário
-    return response;
+  },
+  "global_headers": {
+    "User-Agent": "Official-Game-Client/1.0",
+    "X-Source-Origin": "official"
+  }
 }

@@ -1,127 +1,30 @@
-{
-  "game_settings": {
-    "version": "OB56",
-    "region": "US",
-    "precision_mode": "MAXIMUM",
-    "touch_response": "ULTRA_FAST"
-  },
-  "sensitivity_overrides": {
-    "Sensitivity": 100.0,
-    "Sensitivity_preset_0": 100.0,
-    "AuxAimSensitivity": 100.0,
-    "AuxAimSensitivity_preset_0": 100.0,
-    "ScopeSensitivity_1": 100.0,
-    "ScopeSensitivity_2": 100.0,
-    "ScopeSensitivity_4": 100.0,
-    "ScopeSensitivity_8": 100.0
-  },
-  "gameplay_tweaks": {
-    "aim_assist": {
-      "targets": [
-        "bone_head",
-        "bone_Head",
-        "Bone_Head",
-        "optionalab_avatar_67,VdfVEs/unAiSNwqoNzBQoQ9Pkb0=,1899582,0,0VfMEEF3i+YoOQnnG5GDPoh6o6I=,1729154,True,15",
-        "optionalab_avatar_58,IY4w0d/F19uJPqEx/C3DbS10LPY=,2725492,0,1tq1k8gAVK+XC8iI7mVfxFNNbAY=,2491235,True,15",
-        "optionalab_avatar_60,09X1SGOQCgct89WyajMLKNVf4QU=,2727469,0,peQYJ6mJK39qB7SiiRk5UV6dB7Y=,2475638,True,15",
-        "optionalab_avatar_56,Up5AX+Gtrxp4j0IuRWLrnrdoPmM=,2218036,0,1nTdXThoFt68lfuGKeRWBTV/H4E=,2036700,True,15",
-        "optionalab_avatar_69,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_51,Dg4OKBPqmORWXZPP+Ihic/hEs0U=,2312728,0,S2+8xus1Cq/4TazIpp+T9M2XDak=,2278965,True,15",
-        "optionalab_avatar_05,eU7711KHlFnxk/eKZgMXAhgPL0A=,855789,0,q5f/KVidqGatEu001rXeovnfzu8=,776556,True,15",
-        "optionalab_avatar_34,gjbAS7sLY4RjEKozWwGUjN7gFgA=,1450260,0,WMEcDzYvmd4uZSLZY1aKGNrg2RM=,1319735,True,15",
-        "optionalab_avatar_33,CLMFAPj1RZbXZ7fhwX6kZAJ5zHE=,3818058,0,kh6x+tRSMeT+0/zQgVrFxgUIYz0=,3467819,True,15",
-        "optionalab_avatar_50,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_57,I6nanh13mDo+AMU6IlbRT6jSyU8=,2960905,0,25k+Is6sq9BoN2GQghOXlufcRH0=,2686063,True,15",
-        "optionalab_avatar_68,v7YKsGAGVyX3DEZrD2XjwYdekKY=,1874165,0,Mm+TVkTYOXeCwcAJGZDDIAGBd3g=,1730309,True,15",
-        "optionalab_avatar_61,LwmZqKmEe/iHimXg6VSq60u8qyU=,2791758,0,BzM92EeeXBgoKXxj7VO3Fyl9P8A=,2574467,True,15",
-        "optionalab_avatar_66,PB9xjBkeW6coem1hSCiGvokg7O8=,1884719,0,QJgO2TyvugVATQKK3DQIrpIWVeE=,1728656,True,15",
-        "optionalab_avatar_59,s4qjhlDduXslcb5M/NJUh5C1AvY=,2986130,0,Y17YMs3vSZlCpZtRXieLnVURoXE=,2695126,True,15",
-        "optionalab_avatar_32,ujYaCh62PMnFW/uR4h7zh7y7vpI=,3001818,0,b5PqotmVaIK7YbIqaDMVZfo4iRo=,2801576,True,15",
-        "optionalab_avatar_35,PVdPx++IEgbM63Zhe895/lLLRc0=,2242422,0,D4nQI1Lwd2bWgyIHXg4SFZGXj5E=,2058604,True,15",
-        "optionalab_avatar_03,UdxOpU0DTsH0EM9rfMLDAVeFgI4=,847902,0,pF0Ar3x4cZrPkPnuYtneKWJ0syE=,774365,True,15",
-        "optionalab_avatar_04,QOQakQe6znRuO/WVucd+kmYrU1c=,1490710,0,dh9dDeSfFhYrDoJOE5YndG/gDBs=,1362164,True,15",
-        "optionalab_avatar_male_animctrl,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_26,Hu+wp+W4pTSODHP0M5xB+nzcKQM=,1473304,0,2kf1kquTU+vjWwQXnUkYlrSBtDU=,1350607,True,15",
-        "optionalab_avatar_19,qJU6rCAXsdQZlEfeFozuF2/stJw=,767896,0,G1Tz1EFjcnZLnffNqoiYrsiDjm0=,701752,True,15",
-        "optionalab_avatar_21,CCMUut4e+llHcEIIU7GeHf32K"optionalab_avatar_28,W1dctJiH2WB1WXkacHBo5uiapVA=,2275193,0,jbNEEMZvZUQG0RkK7p0cj8M8Zwk=,2013674,True,15",
-        "optionalab_avatar_10,LlsVdQyNUG7zG6EEoGIiNbKpIjw=,898469,0,vCGx1HDsSkOwMYY565LgN5Zcr54=,831564,True,15",
-        "optionalab_avatar_44,6tl4SU0SlcdIg8CBZmeTTyXV1oc=,3048240,0,6ScDags8yEbl2zd3SVYyW4CP4jw=,2747655,True,15",
-        "optionalab_avatar_43,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_75,bOxa99gClKuufC4G9WAJ2uaezYQ=,1868473,0,lL7hO/eeHXTbWJdjfqkjrWSqDb8=,1716022,True,15",
-        "optionalab_avatar_72,crNcaPOkeUvgz4F9urP6O0do8Jw=,2727300,0,bB/j9//lnnvDw+cpjCGGrb4xbck=,2516669,True,15",
-        "optionalab_avatar_11,SAVHP/IgznP/yRKhazt+i390IeY=,1118291,0,i8SJMpUaXZo5LmDEJs7Rgyd2QAk=,1016018,True,15",
-        "optionalab_avatar_16,18m/g5iUVGJBbwwHR480Do1ghPo=,3300621,0,rtJCNpeCPoAdWydsgiBWHVd/mVE=,3103167,True,15",
-        "optionalab_avatar_29,a11YMaJRzGNvT2uOMK8b0WNe2KM=,2327579,0,V/HRLABewCjXOYeW+mC0AGDJkf4=,2171037,True,15",
-        "optionalab_avatar_20,ErDVGTes3yRx/euwGorBkGT+h8o=,1857262,0,98Fq2e9F74VVKGk0AwW4wsSSIfc=,1710145,True,15",
-        "optionalab_avatar_27,trXagGF7kQwmidIWnRqqWHhlP7g=,1216849,0,bp9zD6xBodrtKof1WCopuOWgqww=,1119997,True,15",
-        "optionalab_avatar_18,/U+hSX+bPs8DEUkDq2Y9PNbnMg4=,2055082,0,mpt6bAkhMj64SomdZIwEWws1FrA=,1837851,True,15",
-        "optionalab_avatar_73,vukeRxNjid++9vjutRhVRXeegj4=,1674015,0,qCCARIHEwNqYqWzWVhRusPe8HjM=,1514392,True,15",
-        "optionalab_avatar_74,8TVPAPFG7DklEksL9QnoHDDFqqE=,2435582,0,9zBxLrMdfF2qFc3wQBMlozheZVA=,2270844,True,15",
-        "optionalab_avatar_80,L2Ssr+w3A8DBqqvUIZ0BWp60Ajg=,2968151,0,va694ZRtkRaVtNBiQ/a75c+C5Vk=,2856385,True,15",
-        "optionalab_avatar_42,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_45,hYvZ8VNYu2Fjx96pkyWdz0lDrvY=,858978,0,qQPmvPFjZ9AjFIRNdDktCj6CZz4=,777440,True,15",
-        "optionalab_avatar_01,0/+j7CTmMuCY4xpXaAue6+sIRDo=,1667528,0,wOsJ/9mugMjOfjxeW6rGrpRi0eg=,1501237,True,15",
-        "optionalab_avatar_06,ftTvNQF2oYgtwzd90IjG4Od0G78=,795647,0,G3FcSNfo85/hVN90pRYvyJe4haw=,731861,True,15",
-        "optionalab_avatar_30,+MHCOw2w9gMrB+R5KlbdgouG3hA=,1828588,0,IkMzdv/OKbMC5LIVn9csznW1NKc=,1663287,True,15",
-        "optionalab_avatar_08,QwX4QL3DgGSWstd3viaUquZ5HDs=,1027621,0,rpOnm7jq8lTnuz62ZD8zBppndSM=,932431,True,15",
-        "optionalavatarres_commonab_shader,YpaEhYidp6usYQWACQZtS2loewI=,397246,0,1DOKvSCVVlMGWcCx8dCp6vgf6cs=,331449,True,15",
-        "optionalab_avatar_37,G2qoUIZ4I4MS9WhP1KxR/qvzf9g=,2680299,0,0AJRH625KHcgw4Z/P6ffPXDCR2A=,2415528,True,15",
-        "optionalab_avatar_63,o7UqtQch1BJNQgfSJqFG95SHPXc=,2438515,0,sRwUINvbJt90z3G2DzIQrJrP/tA=,2243273,True,15",
-        "optionalab_avatar_64,2tP0w5kGCPh0XVtTbsXRDxCtlAA=,2635595,0,12oj1RrOx9F03mex7QZohIMs/DM=,2393084,True,15",
-        "optionalab_avatar_52,V1inC6uWKc8+2ITPPBSxaE+GBZQ=,726546,0,jWTyv7ejApNH4dkZgUI9IiijrsQ=,666241,True,15",
-        "optionalab_avatar_55,F9leIssjBxrn3S/4MTrysgNJHMQ=,3467053,0,ICG4immI02DzgIYX576NEYUwtqc=,3317836,True,15",
-        "optionalab_avatar_09,jKXJrjMOtwkpnsMy0dEW6FYzmM8=,1250741,0,c9+O3tn95KaIatKCrzRpr4GEoUM=,1136181,True,15",
-        "optionalab_avatar_36,/W0RTYeSx2FsDBEeBOg01lLeMX4=,1987060,0,Xu/B51XplL/0BTWqm56QUILXY5A=,1815237,True,15",
-        "optionalab_avatar_31,Zlr+5sNVaaiij653c2th1JQg/L4=,2636667,0,cC805Twbm1uSwyVPcw3y59HwjXg=,2327390,True,15",
-        "optionalab_avatar_38,fY+V/g5ly68AQRNSPTsXobJUziI=,2380033,0,OM3+ncE2jjMSrOJVwlwTa0WQ8G4=,2167079,True,15",
-        "optionalab_avatar_07,BJ9MQCWQMuIRlOQOsX9CticWXdw=,2509418,0,QXDf7cFNi0GVRkqElNB+Rhnf4zs=,2417025,True,15",
-        "optionalab_avatar_54,7fG8s+df3LRzMzmfAusjoOMtkdk=,1909930,0,EgTlMiCi2bkxzHi/TIvF0W9yx7w=,1761525,True,15",
-        "optionalab_avatar_53,zuGC9IAznzFc+tf5pwFr+NzrIJU=,1838143,0,4OoFtqpLAf0/jznQe5ehUj8Qsag=,1711638,True,15",
-        "optionalab_avatar_65,1F5M+0TK83fuezDfZlcTCVZ4Esc=,1849391,0,oEJ+1ZpUNd275EifDzdzTwHDa5A=,1702218,True,15",
-        "optionalab_avatar_62,XZ5pQpfezaKDovE4h9lCg+Dzbso=,2401777,0,Mh/rRCCyjN8XsrLxJK/uXFtoQDk=,2187624,True,15",
-        "optionalab_avatar_female_animctrl,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_40,3jntyFInvAlMStw1qYXNJMEDGX4=,2100127,0,D2XX4+JDLMBaAPMMBXGQgYjCp9g=,1910951,True,15",
-        "optionalab_avatar_78,8jRqTkDcAAiMtoEi3rOGtsiZ+Oc=,2501546,0,D+3jItRiBPgpgaHmX6B2OoDY7oI=,2388436,True,15",
-        "optionalab_avatar_47,Yo2lTdkokeJ279gjHPb7YuExmcg=,3471811,0,kpanzoqIpayJK/e7XzAmSgW7S7I=,3328170,True,15",
-        "optionalab_avatar_71,9gnFAfH+/Knir+SjTYSmLJLBQVE=,2051121,0,f+RLhwCKHfrk6glgBBmRznBtBhg=,1901103,True,15",
-        "optionalab_avatar_49,uJv8XNhY0ziR5W3G05kHzqEbM1c=,1197597,0,cqHTtzSzOGF4pG3fo2BzBi6rfw8=,1096310,True,15",
-        "optionalab_avatar_76,wtpjlGdjMArgV3A86cM7pgVTzK4=,1878068,0,3T1F0EoHQq6ORWdTTmI+GjqqUWw=,1723490,True,15",
-        "optionalab_avatar_22,vyot5kIxxPyPsSr84J8mFFvUhX0=,2686906,0,L2DVDG0FCQJx46MIuqywd2aZ8Hs=,2576575,True,15",
-        "optionalab_avatar_25,reNjNODfQiLICdqEOdMb4BPti/k=,1694104,0,7VmOQy08f2lPOWfHTTOfxkyXGlQ=,1528276,True,15",
-        "optionalab_avatar_13,2jmj7l5rSw0yVb/vlWAYkK/YBwk=,0,0,yIMMzzqGPkico39NpXK60OBdB3s=,20,True,15",
-        "optionalab_avatar_14,9bbXCC3IijbMgjITgzBCVw7bb1Q=,1335564,0,1z/jWSZ01rpMGJuPGHoHPHpaIqI=,1226142,True,15",
-        "optionalab_avatar_48,5/IAgB4+Mk6qfOh8srpZZW6nXz0=,1769967,0,KVsvmsC4CeUMotczUSXwn/0R3ak=,1616048,True,15",
-        "optionalab_avatar_77,01ngza0LvFZ6eDJ7sfHpx1yqLB4=,1802034,0,LD4CiR3/tM1s5vKJWBd4Cnuw1xo=,1665617,True,15",
-        "optionalab_avatar_70,4mHaW10smufdE/cEakPxa05ErP8=,1619554,0,UAsRxgjSuTY1nBXeCLSmkBB9enY=,1472298,True,15",
-        "optionalab_avatar_79,dYC+wX9xLW1aVATnl4gMPbH54F8=,3456516,0,Sr2Q0lQ4VjbS+cpj75L3/+Looyc=,3307267,True,15",
-        "optionalab_avatar_46,qi/UNPDnLfYFIj6HiJ0XQHWgq3U=,1730753,0,vyMAaP+4XbXjJR4ida+XZtOvZYQ=,1683151,True,15",
-        "optionalab_avatar_41,Vq7C2ISvi2JLPg9aqcR2hRhxCyY=,1192273,0,ARWrUccWpYzJpvlK4YM42AOHANE=,1087676,True,15",
-        "optionalab_avatar_15,ZVhYH6NmE5qrrSQf2LJNHQMA92M=,1306114,0,pe3bs8vmBWHQq3hoaOvWzIKO+ss=,1187180,True,15",
-        "optionalab_avatar_12,GHJ+Aoh7qUMERU+W8i8MHAl+DWE=,1277774,0,yXgk7robpmGT+qnLhJonao0wW7k=,1179431,True,15",
-        "optionalab_avatar_24,RIAMH8K+1+2YoD9gvioYKTpznD0=,1484851,0,lwCnjrnxOY+58Q1ckRcycRyn7/A=,1360927,True,15",
-        "optionalab_avatar_23,lPrgRv/YE3b4YjOSPabj5vzdSLw=,2785644,0,XZeF98l/QSHYDvMyM1k/wSp4EOs=,2681403,True,15"
-      ],
-      "direction": "bone_head"
-    },
-    "esp_settings": {
-      "esp_box": true,
-      "box_color": "RGB(255, 0, 0)",
-      "box_thickness": 2,
-      "show_distance": true,
-      "show_health": true,
-      "draw_skeleton": false
-    },
-    "UseAuxAimNew": 120,
-    "UseAuxAimDash": 120,
-    "UseAuxAimDrive": 120,
-    "UseAuxAimParachute": 120,
-    "HighFPS": 120,
-    "SmoothHighFrame": 120,
-    "Quality": 120
-  },
-  "touch_optimization": {
-    "touch_precision": 100.0,
-    "input_lag_reduction": true,
-    "deadzone_removal": true
-  }
+// Exemplo de script para ProxyPin (Manipulação de Tráfego HTTP)
+// Este script altera cabeçalhos de requisição para simular fontes específicas
+function onRequest(request) {
+    // Alvo: com.dts.freefiremax
+    // Domínio de atualização/recursos: https://dl.aw.freefiremobile.com/live/abhotupdates/ios_max/optional/optionalavatarres/781/fileinfo
+    
+    if (request.url.includes("dl.aw.freefiremobile.com")) {
+        // Injeção de configurações via Headers para simular escrita no plist: /var/mobile/Library/Preferences/com.dts.freefiremax.plist
+        request.headers["X-FF-Resolution"] = "2880x1620";
+        request.headers["X-FF-RefreshRate"] = "120Hz";
+        request.headers["X-FF-FPS"] = "120";
+        request.headers["X-FF-TouchDelay"] = "0";
+        request.headers["X-FF-TouchResponse"] = "super_fast";
+        request.headers["X-FF-Recoil-Reduction"] = "100%";
+        request.headers["X-Injection-Path"] = "/var/mobile/Library/Preferences/com.dts.freefiremax.plist";
+        request.headers["X-FF-BoneHead-Size"] = "8.0";
+        request.headers["X-FF-BoneHead-PosX"] = "0";
+        request.headers["X-FF-BoneHead-PosY"] = "0";
+    }
+
+    request.headers["User-Agent"] = "Official-Game-Client/1.0";
+    request.headers["X-Source-Origin"] = "official";
+    
+    return request;
+}
+
+function onResponse(response) {
+    // Processa a resposta do servidor se necessário
+    return response;
 }

@@ -1,26 +1,26 @@
 {
-  "rule_name": "Free Fire Max Injection",
-  "target_app": "com.dts.freefiremax",
-  "condition": {
-    "url_contains": "dl.aw.freefiremobile.com",
-    "target_url": "https://dl.aw.freefiremobile.com/live/abhotupdates/ios_max/optional/optionalavatarres/781/fileinfo"
-  },
-  "injection_settings": {
-    "path": "/var/mobile/Library/Preferences/com.dts.freefiremax.plist",
-    "headers": {
-      "X-FF-Resolution": "2880x1620",
-      "X-FF-RefreshRate": "120Hz",
-      "X-FF-FPS": "120",
-      "X-FF-TouchDelay": "0",
-      "X-FF-TouchResponse": "super_fast",
-      "X-FF-Recoil-Reduction": "100%",
-      "X-FF-BoneHead-Size": "8.0",
-      "X-FF-BoneHead-PosX": "0",
-      "X-FF-BoneHead-PosY": "0"
+  "CursorSystem": {
+    "Enabled": true,
+    "Mode": "Relative",
+    "TargetReference": "bone_Head",
+    "Anchor": {
+      "Type": "Bone",
+      "Name": "bone_Head",
+      "OffsetX": 0.0,
+      "OffsetY": 0.0,
+      "OffsetZ": 0.0
+    },
+    "Movement": {
+      "Tracking": true,
+      "Smoothness": 0.85,
+      "Interpolation": true,
+      "UpdateMode": "LateUpdate"
+    },
+    "Cursor": {
+      "Visible": true,
+      "RelativePosition": true,
+      "FollowTarget": true,
+      "InputOverride": false
     }
-  },
-  "global_headers": {
-    "User-Agent": "Official-Game-Client/1.0",
-    "X-Source-Origin": "official"
   }
 }

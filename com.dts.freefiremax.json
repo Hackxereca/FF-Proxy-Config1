@@ -1,26 +1,41 @@
+
 {
-  "CursorSystem": {
-    "Enabled": true,
-    "Mode": "Relative",
-    "TargetReference": "bone_Head",
-    "Anchor": {
-      "Type": "Bone",
-      "Name": "bone_Head",
-      "OffsetX": 0.0,
-      "OffsetY": 0.0,
-      "OffsetZ": 0.0
+  "project": "HZ FF MAX DNS",
+  "version": "1.0",
+  "mode": "dns_diagnostics",
+  "target": "com.dts.freefiremax",
+  "domains": [
+    {
+      "host": "client.us.freefiremobile.com",
+      "test": "dns_resolution"
     },
-    "Movement": {
-      "Tracking": true,
-      "Smoothness": 0.01,
-      "Interpolation": true,
-      "UpdateMode": "LateUpdate"
+    {
+      "host": "loginbp.ppmainecoonghj.com",
+      "test": "dns_resolution"
     },
-    "Cursor": {
-      "Visible": true,
-      "RelativePosition": true,
-      "FollowTarget": true,
-      "InputOverride": false
+    {
+      "host": "dl.gmc.freefiremobile.com",
+      "test": "dns_resolution"
+    },
+    {
+      "host": "brnetwork.ggblueshark.com",
+      "test": "dns_resolution"
+    },
+    {
+      "host": "core-gmc.freefiremobile.com",
+      "test": "dns_resolution"
     }
+  ],
+  "optimization": {
+    "preserve_official_ips": true,
+    "preserve_ttl": true,
+    "dns_cache": true,
+    "force_ip": false,
+    "block_domains": false
+  },
+  "monitoring": {
+    "measure_dns_latency": true,
+    "measure_resolution_success": true,
+    "compare_networks": true
   }
 }
